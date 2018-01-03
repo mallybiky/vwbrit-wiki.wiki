@@ -6,3 +6,6 @@ Na de ingave van de [inschrijver](inschrijver) informatie volgt het overzicht va
 
 ## organisatie selectie
 Klik op de omschrijving van de organisatie om deze te activeren.
+
+#volgend scherm
+Dit scherm wordt gevolgd door de [organisatie details](event).
