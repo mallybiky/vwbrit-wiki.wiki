@@ -1,11 +1,15 @@
 # online VWB deelnemers registratie (in de "cloud")
 
-Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties geregistreerd worden via de VwbRit windows software. Deze software werd lokaal op een windows computer geïnstalleerd. Sinds 1-jan-2018 is het ook mogelijk om de software volledig online (in de "cloud") te gebruiken zodat geen lokale installatie moet uitgevoerd worden. 
+Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties geregistreerd worden via de [VwbRit windows software](http://www.grasoft.be/mtb/index.htm?vwbrit.htm). Deze software werd lokaal op een windows computer geïnstalleerd. Sinds 1-jan-2018 is het ook mogelijk om de software volledig online (in de "cloud") te gebruiken zodat geen lokale installatie moet uitgevoerd worden. 
 
 # Voor- en nadelen van het online werken
-
 ## Voordelen
+* Er moet GEEN installatie meer uitgevoerd worden. De software is online te gebruiken via http://www.grasoft.be/vwbrit/inschrijving. De windows versie heeft aangetoond dat de installatie toch in heel gevallen problemen geeft.
+* De gegevens worden online in de cloud bewaard en niet lokaal op de computer. Je computer mag maw crashen of vastlopen en dan gaan er nog geen gegevens verloren. 
+* Je mag heel gemakkelijk met meerdere inschrijftafels tegelijk werken. Er moeten hierbij geen gegevens tussen de computers onderlijk uitgewisseld worden (niet voordien, niet tijdens en niet nadien).
 
 ## Nadelen
+* Je MOET een continue werkende internet verbinding hebben. In 2018 is dit via veel verschillende manieren mogelijk (wifi, mobiele hotspot, ...).
+* Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. Dit gaat opgelost worden door de software op verschillende plaatsen actief te maken. 
 
 Veel plezier met de software.
