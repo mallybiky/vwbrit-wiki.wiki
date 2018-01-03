@@ -1,4 +1,4 @@
-# inschrijving #
+# inschrijving hoofd scherm #
 Dit is het belangrijkste scherm van de software waar de eigenlijke inschrijving activiteiten worden uitgevoerd. 
 
 # scherm #
