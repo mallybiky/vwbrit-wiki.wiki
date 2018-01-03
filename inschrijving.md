@@ -12,14 +12,15 @@ Dit is het belangrijkste scherm van de software waar de eigenlijke inschrijving 
 ## club - event - datum ##
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/632808986-Capture.PNG)
 
-Onder de titel komt en naam van de club, de organisatie omschrijving en de datum van de organisatie
+Onder de titel komt en naam van de club, de organisatie omschrijving en de datum van de organisatie.
 
 ## deelnemers details ##
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/2010540005-Capture.PNG)
 Dit deel wordt opgevuld nadat een fietser is ingeschreven. Bevat:
-* naam van de fietser
-* barcode van de fietser
-* federatie
+
+* naam van de fietser  
+* barcode van de fietser  
+* federatie  
 * clubnaam: je kan klikken op de clubnaam om de fietsers van de club te tonen (zodat ze langs die weg ook ingeschreven kunnen worden)
 
 ## tafel - afstand - barcode - knoppen - aantal ##
@@ -38,7 +39,8 @@ De afstanden kan ook aangepast worden via de afstand barcodes. De afstand moet N
 Het belangrijkste veld van de hele toepassing is dit veld waar de barcode kan ingevoerd worden. Het is super belangrijk dat de achtergrond kleur groen is want enkel dan is het veld actief en wordt een scan geaccepteerd. 
 De informatie kan ingescand of manueel ingetypt worden, de software maakt geen onderscheid tussen beide. 
 Naast de licentie (VWB, WBV, NTFU) barcode, kan ook:
-* de (Belgische) rijksregisternummer van je e-id ingebracht worden. Dit kan natuurlijk enkel indien het rrnr bij de vwb gekend is. Voor WBV en NTFU fietsers zijn de rrnrs NIET gekend!
+
+* de (Belgische) rijksregisternummer van je e-id ingebracht worden. Dit kan natuurlijk enkel indien het rrnr bij de vwb gekend is. Voor WBV en NTFU fietsers zijn de rrnrs NIET gekend!  
 * het 8-cijfer vwb lidnr ingevoerd worden. 
 
 ### bewaar ###
