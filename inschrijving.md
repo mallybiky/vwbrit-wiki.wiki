@@ -4,12 +4,14 @@ Dit is het belangrijkste scherm van de software waar de eigenlijke inschrijving 
 # scherm #
 ## titel ##
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/4103667587-Capture.PNG)
+
 * Op het titel onderdeel kunnen de verschillende menu punten uitgevoerd worden. 
 * Een klik op het GraSoft logo herstart de inschrijving zodat alle organisatie parameters opnieuw moeten ingebracht worden.
 * Een klik op het VWB logo brengt je naar de VWB website. 
 
 ## club - event - datum ##
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/632808986-Capture.PNG)
+
 Onder de titel komt en naam van de club, de organisatie omschrijving en de datum van de organisatie
 
 ## deelnemers details ##
@@ -22,6 +24,7 @@ Dit deel wordt opgevuld nadat een fietser is ingeschreven. Bevat:
 
 ## tafel - afstand - barcode - knoppen - aantal ##
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/3315874504-Capture.PNG)
+
 Dit stuk is veruit het belangrijkst van het hele scherm.
 
 ### tafel ###
@@ -55,6 +58,7 @@ Je kan op het aantal klikken om een nieuwe pagina te krijgen met alle deelnemers
 ## extra informatie ##
 ### overzicht van de deelnemers per tafel ###
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/2976295655-Capture.PNG)
+
 Deze grafiek kan misschien in eerst instantie niet nodig zijn maar je kan er allerlei extra informatie mee opvragen:
 
 1. Een klik op een onderdeel van de taart toont je alle deelnemers van de geselecteerde tafel. Hier kan inschrijvingen wissen.
@@ -65,4 +69,5 @@ Deze grafiek kan misschien in eerst instantie niet nodig zijn maar je kan er all
 
 ### deelnemers ###
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/3985353291-Capture.PNG)
+
 Hier worden de deelnemers getoond nadat ze ingeschreven zijn. De deelnemers van andere tafels worden NIET getoond tenzij de "internet of things" optie aan staat.
