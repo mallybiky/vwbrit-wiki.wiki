@@ -1,4 +1,4 @@
-# organisatie #
+# organisatie parameters #
 Elke organisatie heeft nog een aantal specifieke parameters die op dit scherm ingevoerd worden.
 
 # scherm #
