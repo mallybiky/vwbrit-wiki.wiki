@@ -6,16 +6,16 @@ Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties
 ## Voordelen
 * Er moet GEEN installatie meer uitgevoerd worden. De software is online te gebruiken via https://www.grasoft.be/vwbrit/inschrijving en http://www2.grasoft.be/vwbrit/inschrijving (de "backup" link). De windows versie heeft immers aangetoond dat de installatie toch in heel gevallen problemen geeft.
 * De gegevens worden online in de cloud bewaard en niet lokaal op de computer. Je computer mag maw crashen of vastlopen en dan gaan er nog geen gegevens verloren. 
-* Je mag heel gemakkelijk met meerdere inschrijftafels tegelijk werken. Er moeten hierbij geen gegevens tussen de computers onderlijk uitgewisseld worden (niet voordien, niet tijdens en niet nadien).
+* Je kan heel gemakkelijk met meerdere inschrijftafels tegelijk werken. Er moeten hierbij geen gegevens tussen de computers onderlijk uitgewisseld worden (niet voordien, niet tijdens en niet nadien).
 * Je moet er zelf niet meer voor zorgen dat je de actuele versie van de software hebt.
 * Verschillende virusscanners zagen de oude windows toepassing als een bedreiging omdat, wereldwijd gezien, maar weinig werd gedownload en gebruikt. De online versie is voor virusscanners geen probleem.
 * Met de online versie beschik je altijd over de nieuwste VWB, WBV en NTFU ledenlijsten. 
 
 ## Nadelen
 * Je MOET een continue werkende internet verbinding hebben. In 2018 is dit via veel verschillende manieren mogelijk (wifi, mobiele hotspot, ...). Een organisatie op 31/12/2017 met 982 deelnemers en 3 tafels verbruikte 215Mb aan data. 
-* Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. Dit gaat opgelost worden door de software op verschillende plaatsen actief te maken. 
+* Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. Dit is opgelost door de software op verschillende plaatsen actief te maken. 
 
-# Flow #
+# Flow #111
 De flow van een organisatie begint met het [ingeven van de tafel verantwoordelijke](inschrijver).
 
 Veel plezier met de software.
