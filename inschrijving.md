@@ -63,10 +63,8 @@ Je kan op het aantal klikken om een nieuwe pagina te krijgen met alle deelnemers
 
 Deze grafiek kan misschien in eerst instantie niet nodig zijn maar je kan er allerlei extra informatie mee opvragen:
 
-1. Een klik op een onderdeel van de taart toont je alle deelnemers van de geselecteerde tafel. Hier kan inschrijvingen wissen.
-
-2. Een klik op een kwartier onderdeel toont je alle deelnemers van dat kwartier en die tafel. Hier kan inschrijvingen wissen.
-
+1. Een klik op een onderdeel van de taart toont je alle deelnemers van de geselecteerde tafel. Hier kan je inschrijvingen wissen.
+2. Een klik op een kwartier onderdeel toont je alle deelnemers van dat kwartier en die tafel. Hier kan je inschrijvingen wissen.
 3. Een klik op de tafel aan de rechterkant verbergt de informatie van die tafel het overzicht. 
 
 ### deelnemers ###
