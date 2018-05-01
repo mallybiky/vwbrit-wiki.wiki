@@ -15,7 +15,7 @@ Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties
 * Je MOET een continue werkende internet verbinding hebben. In 2018 is dit via veel verschillende manieren mogelijk (wifi, mobiele hotspot, ...). Een organisatie op 31/12/2017 met 982 deelnemers en 3 tafels verbruikte 215Mb aan data. 
 * Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. Dit is opgelost door de software op verschillende plaatsen actief te maken. 
 
-# Flow #111
+# Flow
 De flow van een organisatie begint met het [ingeven van de tafel verantwoordelijke](inschrijver).
 
 Veel plezier met de software.
