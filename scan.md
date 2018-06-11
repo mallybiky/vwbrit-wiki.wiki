@@ -3,6 +3,7 @@ Op dit scherm worden de deelnemers geregistreerd en is daarmee een belangrijk sc
 
 # scherm #
 ![capture.png](https://bitbucket.org/repo/kMRrzao/images/2800394581-capture.png)
+
 Het belangrijkste veld van de hele toepassing is dit veld waar de barcode kan ingevoerd worden. Het is super belangrijk dat de achtergrond kleur groen is want enkel dan is het veld actief en wordt een scan geaccepteerd. 
 De informatie kan ingescand of manueel ingetypt worden, de software maakt geen onderscheid tussen beide. 
 Naast de licentie (VWB, WBV, NTFU) barcode, kan ook:
