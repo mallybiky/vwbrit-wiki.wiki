@@ -36,15 +36,17 @@ Bij de registratie van de organisatie bij de vwb, worden een aantal afstanden op
 De afstanden kan ook aangepast worden via de afstand barcodes. De afstand moet NIET bij elke deelnemer veranderd worden. 
 
 ### start scanning ###
-Via deze knop wordt het scan scherm geopend waar je de deelnemers kan registreren.
+Via deze knop wordt het [scan scherm](scan) geopend waar je de deelnemers kan registreren. Je kan het scannen ook starten via de alt+s toetsen combinatie.
  
 ### wis inschrijving op scherm ###
 
 ### refresh grafiek ###
 
 ### dag licentie ###
+Voegt een (volwassenen) daglicentie toe. Dit werkt ook via alt+l toetsen combinatie.
 
 ### zoek ###
+Zoek fietsers.
 
 ### totaal ###
 Aan de rechterkant van het scherm staat in het donkerblauw het totaal aantal deelnemers. Dit aantal wordt niet automatisch verhoogd bij inschrijvingen aan andere tafels tenzij de "internet of things" optie aan staat. 
