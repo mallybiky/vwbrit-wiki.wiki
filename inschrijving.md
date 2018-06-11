@@ -38,9 +38,6 @@ De afstanden kan ook aangepast worden via de afstand barcodes. De afstand moet N
 ### start scanning ###
 Via deze knop wordt het scan scherm geopend waar je de deelnemers kan registreren.
  
-
-### bewaar ###
-
 ### wis inschrijving op scherm ###
 
 ### refresh grafiek ###
