@@ -23,8 +23,8 @@ Dit deel wordt opgevuld nadat een fietser is ingeschreven. Bevat:
 * federatie  
 * clubnaam: je kan klikken op de clubnaam om de fietsers van de club te tonen (zodat ze langs die weg ook ingeschreven kunnen worden)
 
-## tafel - afstand - barcode - knoppen - aantal ##
-![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/3315874504-Capture.PNG)
+## tafel - afstand - knoppen - aantal ##
+![capture.png](https://bitbucket.org/repo/kMRrzao/images/180304360-capture.png)
 
 Dit stuk is veruit het belangrijkst van het hele scherm.
 
@@ -35,7 +35,8 @@ Hier kan je het nr van de inschrijftafel ingeven. Dit nr moet uniek zijn over al
 Bij de registratie van de organisatie bij de vwb, worden een aantal afstanden opgegeven en die kunnen hier gekozen worden. 
 De afstanden kan ook aangepast worden via de afstand barcodes. De afstand moet NIET bij elke deelnemer veranderd worden. 
 
-### barcode ###
+### start scanning ###
+Via deze knop wordt het scan scherm geopend waar je de deelnemers kan registreren.
 Het belangrijkste veld van de hele toepassing is dit veld waar de barcode kan ingevoerd worden. Het is super belangrijk dat de achtergrond kleur groen is want enkel dan is het veld actief en wordt een scan geaccepteerd. 
 De informatie kan ingescand of manueel ingetypt worden, de software maakt geen onderscheid tussen beide. 
 Naast de licentie (VWB, WBV, NTFU) barcode, kan ook:
