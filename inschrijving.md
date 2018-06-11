@@ -46,7 +46,7 @@ Via deze knop wordt het [scan scherm](scan) geopend waar je de deelnemers kan re
 Voegt een (volwassenen) daglicentie toe. Dit werkt ook via alt+l toetsen combinatie.
 
 ### zoek ###
-[Zoek fietsers](zoekfietsers). Je kan het scannen ook starten via de alt+z toetsen combinatie.
+[Zoek fietsers](zoekfietsers). Dit werkt ook via alt+z toetsen combinatie.
 
 ### totaal ###
 Aan de rechterkant van het scherm staat in het donkerblauw het totaal aantal deelnemers. Dit aantal wordt niet automatisch verhoogd bij inschrijvingen aan andere tafels tenzij de "internet of things" optie aan staat. 
