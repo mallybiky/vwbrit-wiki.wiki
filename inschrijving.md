@@ -39,8 +39,10 @@ De afstanden kan ook aangepast worden via de afstand barcodes. De afstand moet N
 Via deze knop wordt het [scan scherm](scan) geopend waar je de deelnemers kan registreren. Je kan het scannen ook starten via de alt+s toetsen combinatie.
  
 ### wis inschrijving op scherm ###
+Verwijderd de laatst ingeschreven deelnemer (waarvan de gegevens nog zichtbaar op het scherm staan).
 
 ### refresh grafiek ###
+De inhoud van de "inschrijvingen per kwartiel per tafel" worden opnieuw opgevraagd aan de cloud en opnieuw opgebouwd.
 
 ### dag licentie ###
 Voegt een (volwassenen) daglicentie toe. Dit werkt ook via alt+l toetsen combinatie.
