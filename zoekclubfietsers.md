@@ -5,3 +5,7 @@ Je kan ook nog klikken op het pijltje rechts van de dropdown list om te zien wel
 Leden van de geselecteerde club die reeds ingeschreven zijn, worden in het groen aangegeven. Ook de tafel en afstand is zichtbaar. 
 # scherm #
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/2815078209-Capture.PNG)
+
+# extra functionaliteit #
+* Je kan dubbelklikken op een fietser om deze in te schrijven het het zoek scherm te verlaten.
+* Je kan meerdere fietsers "activeren" om ze daarna in te schrijven of hun inschrijving te wissen.
