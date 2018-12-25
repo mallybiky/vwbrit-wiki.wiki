@@ -3,3 +3,7 @@ Gebruik de achternaam + voornaam om fietsers op te zoeken. Je kan ook een stuk v
 
 # scherm #
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/1825990450-Capture.PNG)
+
+# extra functionaliteit #
+* Je kan dubbelklikken op een fietser om deze in te schrijven het het zoek scherm te verlaten. 
+* Je kan meerdere fietsers "activeren" om ze daarna in te schrijven of hun inschrijving te wissen.
