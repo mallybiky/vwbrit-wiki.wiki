@@ -18,3 +18,8 @@ Je kan dit scherm verlaten met de "stop scanning" knop of met de ESC toets.
 Een fietser waarvan de barcode niet gekend is in de database, wordt als volgt ingegeven. Er is GEEN mogelijkheid om deze fietser toch als licentie fietser te laten deelnemen aan je organisatie. Wil een daglicentie kan dan uiteraard wel. Je kan dit scherm bevestigen via enter, esc of een klik op de accept knop. 
 
 ![capture.png](https://bitbucket.org/repo/kMRrzao/images/2532643964-capture.png)
+
+* Reeds ingeschreven
+Een deelnemer kan maar 1 keer geregistreerd worden en daarom onderstaande melding. De gegevens van de deelnemer worden opgehaald en getoond op het scherm na het accepteren van de foutmelding. Daarna kan de deelnemer gewist worden indien nodig. 
+
+![capture.png](https://bitbucket.org/repo/kMRrzao/images/2168696263-capture.png)
