@@ -15,5 +15,6 @@ Je kan dit scherm verlaten met de "stop scanning" knop of met de ESC toets.
 
 # probleem gevallen #
 * Niet gekende fietser
-Een fietser waarvan de barcode niet gekend is in de database, wordt als volgt ingegeven. Er is GEEN mogelijkheid om deze fietser toch als licentie fietser te laten deelnemen aan je organisatie. Wil een daglicentie kan dan uiteraard wel.
+Een fietser waarvan de barcode niet gekend is in de database, wordt als volgt ingegeven. Er is GEEN mogelijkheid om deze fietser toch als licentie fietser te laten deelnemen aan je organisatie. Wil een daglicentie kan dan uiteraard wel. Je kan dit scherm bevestigen via enter, esc of een klik op de accept knop. 
+
 ![capture.png](https://bitbucket.org/repo/kMRrzao/images/2532643964-capture.png)
