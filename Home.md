@@ -18,6 +18,6 @@ Je mag de online en de offline versie NIET door mekaar gebruiken, het is de ene 
 * Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. Dit is opgelost door de software op verschillende plaatsen actief te maken. 
 
 # Flow
-De flow van een organisatie begint met het [ingeven van de tafel verantwoordelijke](inschrijver).
+De flow van een organisatie begint met het [ingeven van de tafel verantwoordelijke](inschrijver). Vergeet niet helemaal op het einde van de organisatie de deelnemers door te sturen naar de VWB. Dit gebeurd via het rapport menu.
 
 Veel plezier met de software.
