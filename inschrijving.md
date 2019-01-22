@@ -32,8 +32,8 @@ Dit stuk is veruit het belangrijkst van het hele scherm.
 Hier kan je het nr van de inschrijftafel ingeven. Dit nr moet uniek zijn over alle tafels heen. Standaard is tafel 1 actief.
 
 ### afstanden ###
-Bij de registratie van de organisatie bij de vwb, worden een aantal afstanden opgegeven en die kunnen hier gekozen worden. 
-De afstanden kan ook aangepast worden via de afstand barcodes. De afstand moet NIET bij elke deelnemer veranderd worden. 
+Bij de registratie van de organisatie bij de vwb, worden een aantal afstanden opgegeven en die kunnen hier gekozen worden. Je kan een afstanden barcode tonen (en via je browser afdrukken) via het rapport / afstand barcodes menupunt.
+De afstanden kan ook aangepast worden via de afstand barcodes. De afstand moet NIET bij elke deelnemer veranderd worden. Je scant de afstand barcode in VOOR de deelnemer (maar dat moet niet elke keer gebeuren, enkel bij wijziging van de afstand). 
 
 ### start scanning ###
 Via deze knop wordt het [scan scherm](scan) geopend waar je de deelnemers kan registreren. Je kan het scannen ook starten via de alt+s toetsen combinatie.
