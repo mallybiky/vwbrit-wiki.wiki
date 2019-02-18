@@ -14,7 +14,7 @@ Je mag de online en de offline versie NIET door mekaar gebruiken, het is de ene 
 * Opgeloste fouten of bugs in de software kunnen sneller actief zijn om er geen installatie meer nodig is. 
 
 ## Nadelen
-* Je MOET een continue werkende internet verbinding hebben. In 2018 is dit via veel verschillende manieren mogelijk (wifi, mobiele hotspot, ...). Een organisatie op 31/12/2017 met 982 deelnemers en 3 tafels verbruikte 215Mb aan data. Dit probleem is ondertussen voor een deel verholpen omdat alle deelnemers ook lokaal op de pc bewaard worden (zelfs als de internet connectie even "weg" is). 
+* Je MOET een continue werkende internet verbinding hebben tijdens de inschrijving. Dat is tegenwoordig via veel verschillende manieren mogelijk (wifi, mobiele hotspot, ...). Een organisatie op 31/12/2017 met 982 deelnemers en 3 tafels verbruikte 215Mb aan data. Dit probleem is ondertussen voor een deel verholpen omdat alle deelnemers ook lokaal op de pc bewaard worden (zelfs als de internet connectie even "weg" is). 
 * Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. Dit is opgelost door de software op verschillende plaatsen actief te maken. 
 
 # Flow
