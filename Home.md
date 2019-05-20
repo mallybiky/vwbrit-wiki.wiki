@@ -7,7 +7,7 @@ Je mag de online en de offline versie NIET door mekaar gebruiken, het is de ene 
 ## Voordelen
 * Er moet GEEN installatie meer uitgevoerd worden. De software is online te gebruiken via https://www.grasoft.be/vwbrit/inschrijving en http://www2.grasoft.be/vwbrit/inschrijving (de "backup" link). De windows versie heeft immers aangetoond dat de installatie toch in heel wat gevallen problemen geeft.
 * De gegevens worden online in de cloud bewaard en niet lokaal op de computer. Je computer mag maw crashen of vastlopen en dan gaan er nog geen gegevens verloren. 
-* Je kan heel gemakkelijk met meerdere inschrijftafels tegelijk werken. Er moeten hierbij geen gegevens tussen de computers onderling uitgewisseld worden (niet voordien, niet tijdens en niet nadien).
+* Je kan heel gemakkelijk met meerdere inschrijftafels tegelijk werken. Er moeten hierbij GEEN gegevens tussen de computers onderling uitgewisseld worden (niet voordien, niet tijdens en niet nadien). Het opladen van de gegevens naar de VWB moet maar op 1 pc uitgevoerd worden.
 * Je moet er zelf niet meer voor zorgen dat je de actuele versie van de software hebt.
 * Verschillende virusscanners zagen de oude windows toepassing als een bedreiging omdat deze, wereldwijd gezien, maar weinig werd gedownload en gebruikt. De online versie is voor virusscanners geen probleem.
 * Met de online versie beschik je altijd over de nieuwste VWB, WBV en NTFU ledenlijsten (die elke nacht gesynchroniseerd worden). Fietsers die zeggen dat ze toch in orde zijn met hun licentie hebben nu geen recht van spreken meer (en kunnen dus ook niet ingeschreven worden).
