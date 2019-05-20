@@ -68,3 +68,9 @@ Deze grafiek kan misschien in eerst instantie niet nodig zijn maar je kan er all
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/3985353291-Capture.PNG)
 
 Hier worden de deelnemers getoond nadat ze ingeschreven zijn. De deelnemers van andere tafels worden NIET getoond tenzij de "internet of things" optie aan staat.
+
+# nadat alle deelnemers vertrokken #
+Vergeet, nadat alle deelnemers vertrokken zijn, de organisatie niet af te sluiten en de gegevens door te sturen naar de VWB. Het afsluiten doe je vanuit het rapport menu met het "opladen deelnemers van de VWB" menupunt. Er wordt een bevestiging gevraagd van de actie omdat je na het afsluiten GEEN deelnemers meer kan toevoegen.  
+Het afsluiten van de organisatie moet maar aan 1 tafel gebeuren en dus niet bij elke individuele inschrijftafel. De gegevens van de verschillende tafels moeten ook niet worden samengevoegd.
+
+Je zal na het afsluiten een mail krijgen met alle details van je organisatie. Je kan de organisatie details nadien nog altijd oproepen via https://www.grasoft.be/vwbrit/inschrijving/overzichtperjaar.php.
