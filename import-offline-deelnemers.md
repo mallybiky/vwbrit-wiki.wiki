@@ -1,1 +1,2 @@
-Op de hoofd "help" pagina staat reeds vermeld dat je de online en de offline versie NIET door mekaar gebruiken, het is de ene of de andere.
+Op de [hoofd "help" pagina](Home) staat reeds vermeld dat je de online en de offline versie NIET door mekaar gebruiken, het is de ene of de andere. In een aantal gevallen is dat toch gebeurd en om hier aan tegemoet te komen, is deze import functie voorzien. 
+Via het rapport menu van het offline programma kan je de deelnemers van een tafel exporteren en via deze functie kan je het daar gemaakte bestand importeren in de online versie om op die manier alles samen te brengen. Je kan deze functie herhalen voor elke inschrijftafel.
