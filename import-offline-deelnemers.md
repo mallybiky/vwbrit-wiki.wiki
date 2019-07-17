@@ -1,0 +1,1 @@
+Op de hoofd "help" pagina staat reeds vermeld dat je de online en de offline versie NIET door mekaar gebruiken, het is de ene of de andere.
