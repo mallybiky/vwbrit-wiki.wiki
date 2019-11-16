@@ -1,14 +1,14 @@
-#inschrijver informatie
+# inschrijver informatie #
 Elke inschrijftafel heeft zijn eigen verantwoordelijke die gekenmerkt wordt door zijn (8-cijferig) VWB lidnr (dat terug te vinden is op je VWB licentie).
 
-#scherm
+# scherm #
 ![inschrijver.PNG](https://bitbucket.org/repo/kMRrzao/images/1540635080-inschrijver.PNG)
 
-##VWB lidnr
+## VWB lidnr ##
 Het lidnr van de inschrijver bepaald tegelijk zijn club en de daarbij horende "events" of organisaties. 
 
-##email adres
+## email adres ##
 Het opgegeven email adres wordt gebruikt bij het afsluiten van de inschrijvingen. Het zal de rapporten ontvangen.
 
-#volgend scherm
+# volgend scherm #
 Dit scherm wordt gevold door de [lijst met organisaties van de club](events).
