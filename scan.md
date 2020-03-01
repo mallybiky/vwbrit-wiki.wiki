@@ -11,7 +11,7 @@ Naast de licentie (VWB, WBV, NTFU) barcode, kan ook:
 * de (Belgische) rijksregisternummer van je e-id ingebracht worden. Dit kan natuurlijk enkel indien het rrnr bij de vwb gekend is. Voor WBV en NTFU fietsers zijn de rrnrs NIET gekend!  
 * het 8-cijfer vwb lidnr ingevoerd worden.
 
-Je kan dit scherm verlaten met de "stop scanning" knop of met de ESC toets.
+Je kan dit scherm verlaten met de "stop scanning" knop of met de ESC toets.  
 Dit scherm kan gevolgd worden door het [rugnr scan scherm](scanrugnr) indien er met rugnummers gewerkt wordt. 
 
 # probleem gevallen #
