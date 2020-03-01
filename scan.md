@@ -12,6 +12,7 @@ Naast de licentie (VWB, WBV, NTFU) barcode, kan ook:
 * het 8-cijfer vwb lidnr ingevoerd worden.
 
 Je kan dit scherm verlaten met de "stop scanning" knop of met de ESC toets.
+Dit scherm kan gevolgd worden door het [rugnr scan scherm](scanrugnr) indien er met rugnummers gewerkt wordt. 
 
 # probleem gevallen #
 * Niet gekende fietser
