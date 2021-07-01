@@ -1,11 +1,10 @@
 # online VWB deelnemers registratie (in de "cloud")
 
-Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties geregistreerd worden via de [VwbRit windows software](http://www.grasoft.be/mtb/index.htm?vwbrit.htm). Deze software werd lokaal op een windows computer geïnstalleerd. Sinds 1-mei-2018 is het ook mogelijk om de software volledig online (in de "cloud") te gebruiken zodat geen lokale installatie moet uitgevoerd worden.  
-Je mag de online en de offline versie NIET door mekaar gebruiken, het is de ene of de andere.
+Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties geregistreerd worden via de [VwbRit windows software](https://www.grasoft.be/mtb/index.htm?vwbrit.htm). Deze software werd lokaal op een windows computer geïnstalleerd. Sinds 1-mei-2018 is het ook mogelijk om de software volledig online (in de "cloud") te gebruiken zodat geen lokale installatie moet uitgevoerd worden. Sinds juni 2021 is de offline versie van de software niet meer beschikbaar en blijft enkel de online versie over.  
 
 # Voor- en nadelen van het online werken
 ## Voordelen
-* Er moet GEEN installatie meer uitgevoerd worden. De software is online te gebruiken via https://www.grasoft.be/vwbrit/inschrijving en http://www2.grasoft.be/vwbrit/inschrijving (de "backup" link). De windows versie heeft immers aangetoond dat de installatie toch in heel wat gevallen problemen geeft.
+* Er moet GEEN installatie meer uitgevoerd worden. De software is online te gebruiken via https://www.grasoft.be/vwbrit/inschrijving.
 * De gegevens worden online in de cloud bewaard en niet lokaal op de computer. Je computer mag maw crashen of vastlopen en dan gaan er nog geen gegevens verloren. 
 * Je kan heel gemakkelijk met meerdere inschrijftafels tegelijk werken. Er moeten hierbij GEEN gegevens tussen de computers onderling uitgewisseld worden (niet voordien, niet tijdens en niet nadien). Het opladen van de gegevens naar de VWB moet maar op 1 pc uitgevoerd worden.
 * Je moet er zelf niet meer voor zorgen dat je de actuele versie van de software hebt.
