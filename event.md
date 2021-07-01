@@ -10,7 +10,7 @@ Elke club en ook organisatie heeft minstens 1 verantwoordelijke. Deze is belangr
 ## rugnummers ##
 Sommige organisaties zijn verplicht om de deelnemers een uniek rugnummer mee te geven. Waarschijnlijk is dit afkomstig van problemen die er met sommige deelnemers zijn geweest. De organisatie moet adhv het rugnummer de deelnemende fietser kunnen terugvinden.  
 
-## Voor-inschrijvingen ## 
+## Voor inschrijvingen
 * De covid-19 pandemie van 2020 en 2021 heeft heel wat impact (of toch gehad eens we er vanaf zijn) op het organiseren van fiets tochten. Denk hierbij maar aan voor-inschrijvingen en betalen dat meer en meer zonder cash geld gebeurd (of zelfs verplicht was). Al deze vereisten zijn verwerkt in de VwbRit software (sinds juni 2021) maar dat heeft als implicatie dat de oude offline versie van de software niet meer beschikbaar is sinds 31-mei-2021. Het was immers niet doenbaar om beide versies te voorzien op alle nieuwigheden.
 * Via de 3 opties kan je voor-inschrijvingen activeren, verplicht maken en aangeven of voor ingeschreven fietsers nog langs de inschrijftafel moeten passeren. 
 * De VwbRit voor-inschrijving module is NIET geïntegreerd met de vwb kalender webpagina. De daar gevonden voor-inschrijving module staat volledig los van de deze (en is op zijn beurt niet geïntegreerd met de VwbRit variant). 
