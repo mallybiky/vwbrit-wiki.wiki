@@ -1,0 +1,1 @@
+Paqconiq/bancontact informatie
