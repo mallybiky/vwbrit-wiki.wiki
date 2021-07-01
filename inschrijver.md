@@ -2,7 +2,7 @@
 Elke inschrijftafel heeft zijn eigen verantwoordelijke die gekenmerkt wordt door zijn (8-cijferig) VWB lidnr (dat terug te vinden is op je VWB licentie). Sinds begin 2020 kan je hier ook je vwb barcode alsook je eID barcode gebruiken. 
 
 # scherm #
-![inschrijver.PNG](https://bitbucket.org/repo/kMRrzao/images/1540635080-inschrijver.PNG)
+![inschrijver.PNG](https://bitbucket.org/repo/kMRrzao/images/3191535487-2021-07-01_09h20_51.png)
 
 ## VWB lidnr ##
 Het lidnr van de inschrijver bepaald tegelijk zijn club en de daarbij horende "events" of organisaties. 
