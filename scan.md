@@ -14,6 +14,12 @@ Naast de licentie (VWB, WBV/Cycling Vlaanderen, NTFU) barcode, kan ook:
 Je kan dit scherm verlaten met de "stop scanning" knop of met de ESC toets.  
 Dit scherm kan gevolgd worden door het [rugnr scan scherm](scanrugnr) indien er met rugnummers gewerkt wordt. 
 
+# dag-licenties # 
+Een dag licentie barcode kan worden ingescant maar als er gewekt wordt zonder dag licentie barcodes, kan de registratie evengoed verlopen via de "dag licentie" knop.
+
+# betalen #
+Als de betaling module is geactiveerd bij de [organisatie parameters](event) scherm en er wordt een deelnemers geregistreerd, dan kan een betaling uitgevoerd worden via de "betalen" knop zodat het [betalen](betalen) scherm getoond wordt. Dit scherm zal automatisch getoond worden indien geactiveerd bij de organisatie parameters. 
+
 # probleem gevallen #
 * Niet gekende fietser  
 Een fietser waarvan de barcode niet gekend is in de database, wordt als volgt ingegeven. Er is GEEN mogelijkheid om deze fietser toch als licentie fietser te laten deelnemen aan je organisatie. Met een daglicentie kan dan uiteraard wel. Je kan dit scherm bevestigen via enter, esc of een klik op de accept knop. 
