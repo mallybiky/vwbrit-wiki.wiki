@@ -4,6 +4,9 @@ Sinds jun 2021 is er een betaal module actief in de VwbRit software. Met deze mo
 # scherm #
 ![2021-10-02_14h34_23.png](https://bitbucket.org/repo/kMRrzao/images/1820998595-2021-10-02_14h34_23.png)
 
+# betaal methodes #
+Er kan cash alsook elektronisch betaald worden via [payconiq/bancontact](payconiq-betaling).
+
 # betalen bij volgende deelnemer #
 Betalingen kunnen "opgespaard" worden tussen deelnemers van eenzelfde groep. Zo kan bv een vader betalen voor zijn hele gezin als men samen komt fietsen.  
 Het openstaande bedrag wordt getoond links naast het totaal aantal deelnemers van het hoofdscherm. 
