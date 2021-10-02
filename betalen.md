@@ -4,10 +4,10 @@ Sinds jun 2021 is er een betaal module actief in de VwbRit software. Met deze mo
 # scherm #
 ![2021-10-02_14h34_23.png](https://bitbucket.org/repo/kMRrzao/images/1820998595-2021-10-02_14h34_23.png)
 
-# betalen bij volgende deelnemers # 
+# betalen bij volgende deelnemer #
 Betalingen kunnen "opgespaard" worden tussen deelnemers van eenzelfde groep. Zo kan bv een vader betalen voor zijn hele gezin als men samen komt fietsen.  
 Het openstaande bedrag wordt getoond links naast het totaal aantal deelnemers van het hoofdscherm. 
 ![2021-10-02_14h40_03.png](https://bitbucket.org/repo/kMRrzao/images/1375990371-2021-10-02_14h40_03.png)
 
 # transactie kosten #
-De transactie kosten van 0.25€ van een elektronische betaling worden gedragen door de organisator zoals de belgische wetgeving voorschrijft.
+De transactie kosten van 0.25€ van een elektronische betaling worden gedragen door de organisator zoals de belgische wetgeving voorschrijft. Deze kosten zijn van toepassing per elektronische betaling en dus niet per deelnemer.
