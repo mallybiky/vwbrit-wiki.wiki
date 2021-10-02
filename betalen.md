@@ -10,4 +10,4 @@ Het openstaande bedrag wordt getoond links naast het totaal aantal deelnemers va
 ![2021-10-02_14h40_03.png](https://bitbucket.org/repo/kMRrzao/images/1375990371-2021-10-02_14h40_03.png)
 
 # transactie kosten #
-De transactie kosten van 0.25€ van een elektronische betaling worden gedragen door de organisator zoals de belgische wetgeving voorschrijft. Deze kosten zijn van toepassing per elektronische betaling en dus niet per deelnemer.
+De transactie kosten van 0.25€ van een elektronische betaling worden gedragen door de organisator zoals de Belgische wetgeving voorschrijft. Deze kosten zijn van toepassing per elektronische betaling en dus niet per deelnemer.
