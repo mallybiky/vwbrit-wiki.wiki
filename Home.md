@@ -14,7 +14,7 @@ Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties
 
 ## Nadelen
 * Je MOET een continue werkende internet verbinding hebben tijdens de inschrijving. Dat is tegenwoordig via veel verschillende manieren mogelijk (wifi, mobiele hotspot, ...). Een organisatie op 31/12/2017 met 982 deelnemers en 3 tafels verbruikte 215Mb aan data. Dit probleem is ondertussen voor een deel verholpen omdat alle deelnemers ook lokaal op de pc bewaard worden (zelfs als de internet connectie even "weg" is). 
-* Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. Dit is opgelost door de software op verschillende plaatsen actief te maken. 
+* Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. 
 
 # Flow
 De flow van een organisatie begint met het [ingeven van de tafel verantwoordelijke](inschrijver). Vergeet niet helemaal op het einde van de organisatie de deelnemers door te sturen naar de VWB. Dit gebeurd via het rapport menu.
