@@ -24,3 +24,8 @@ Een fietser waarvan de barcode niet gekend is in de database, wordt als volgt in
 Een deelnemer kan maar 1 keer geregistreerd worden en daarom onderstaande melding. De gegevens van de deelnemer worden opgehaald en getoond op het scherm na het accepteren van de foutmelding. Daarna kan de deelnemer gewist worden indien nodig. 
 
 ![capture.png](https://bitbucket.org/repo/kMRrzao/images/2168696263-capture.png)
+
+* geen lid meer  
+De deelnemer is ooit (sinds 2014) lid geweest maar nu niet meer waardoor de persoon over geen geldige licentie beschikt en via een dag-licentie zal moeten inschrijven. 
+
+![2021-10-02_12h44_20.png](https://bitbucket.org/repo/kMRrzao/images/116530118-2021-10-02_12h44_20.png)
