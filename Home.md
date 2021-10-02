@@ -9,7 +9,7 @@ Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties
 * Je kan heel gemakkelijk met meerdere inschrijftafels tegelijk werken. Er moeten hierbij GEEN gegevens tussen de computers onderling uitgewisseld worden (niet voordien, niet tijdens en niet nadien). Het opladen van de gegevens naar de VWB moet maar op 1 pc uitgevoerd worden.
 * Je moet er zelf niet meer voor zorgen dat je de actuele versie van de software hebt.
 * Verschillende virusscanners zagen de oude windows toepassing als een bedreiging omdat deze, wereldwijd gezien, maar weinig werd gedownload en gebruikt. De online versie is voor virusscanners geen probleem.
-* Met de online versie beschik je altijd over de nieuwste VWB, WBV/[Cycling Vlaanderen](https://cycling.vlaanderen/) en NTFU ledenlijsten (die elke nacht gesynchroniseerd worden). Fietsers die zeggen dat ze toch in orde zijn met hun licentie hebben nu geen recht van spreken meer (en kunnen dus ook niet ingeschreven worden).
+* Met de online versie beschik je altijd over de nieuwste [VWB](https://www.vwb.be/), WBV/[Cycling Vlaanderen](https://cycling.vlaanderen/) en [NTFU](https://www.ntfu.nl/) ledenlijsten (die elke nacht gesynchroniseerd worden). Fietsers die zeggen dat ze toch in orde zijn met hun licentie hebben nu geen recht van spreken meer (en kunnen dus ook niet ingeschreven worden).
 * Opgeloste fouten of bugs in de software kunnen sneller actief zijn om er geen installatie meer nodig is. 
 
 ## Nadelen
