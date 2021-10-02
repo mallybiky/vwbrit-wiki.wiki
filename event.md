@@ -17,7 +17,7 @@ Sommige organisaties zijn verplicht om de deelnemers een uniek rugnummer mee te 
 * Het voor inschrijven zelf gebeurd via (https://www.grasoft.be/vwbrit/inschrijving/voorinschrijving.htm) en kan gebeuren voor organisaties die tot 2 maanden in de toekomst liggen. 
 
 ## Betalen aan de inschrijftafel ##
-* Sinds de juni 2021 is het ook mogelijk om online te betalen aan de inschrijvingstafel 
+* Sinds de juni 2021 is het ook mogelijk om online te betalen aan de inschrijvingstafel.   
 Sinds juni 2021 versie van de VwbRit software is een hele betaalmodule verwerkt (die je kan gebruiken maar het moet niet). Deelnemers kunnen cash betalen (als dat mag van de overheid) alsook elektronisch via [payconiq/bancontact](https://www.payconiq.be/nl) en hun [QR-code](https://www.payconiq.be/nl/faq/wat-is-een-qr-code) systeem. Er zijn wel kosten verbonden aan het gebruik van dit elektronisch betalen (die bij wet niet mogen aangerekend worden aan de betaler): elke payconiq betaling kost 25 eurocent (inc 21% btw). Daarbovenop komt 10&euro; administratie kosten per organisatie zoals de uwe.
 * Payconiq is één van de weinige betaal systemen dat je kan gebruiken zonder extra hardware (zoals een betaal terminal) waardoor de instapdrempel klein is en het werd gebruikt in de VwbRit software.
 
