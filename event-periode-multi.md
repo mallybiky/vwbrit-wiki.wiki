@@ -1,5 +1,6 @@
 # Toevoegen van meerdere periodes #
 Dit scherm is bedoeld voor het toevoegen van meerdere vertrek periodes waarbij de 
+
 * de starttijd van de eerste periode
 * de duur van de periode
 * het maximum aantal deelnemers per periode
