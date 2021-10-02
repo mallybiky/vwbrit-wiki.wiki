@@ -14,7 +14,7 @@ Naast de licentie (VWB, WBV/Cycling Vlaanderen, NTFU) barcode, kan ook:
 Je kan dit scherm verlaten met de "stop scanning" knop of met de ESC toets.  
 Dit scherm kan gevolgd worden door het [rugnr scan scherm](scanrugnr) indien er met rugnummers gewerkt wordt. 
 
-# dag-licenties # 
+# dag-licenties #
 Een dag licentie barcode kan worden ingescant maar als er gewekt wordt zonder dag licentie barcodes, kan de registratie evengoed verlopen via de "dag licentie" knop.
 
 # betalen #
