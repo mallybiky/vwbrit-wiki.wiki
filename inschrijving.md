@@ -83,4 +83,4 @@ In de titel van het tab blad staan 2 getallen (38/56). Het eerst getal is hoevee
 Vergeet, nadat alle deelnemers vertrokken zijn, de organisatie niet af te sluiten en de gegevens door te sturen naar de VWB. Het afsluiten doe je vanuit het rapport menu met het "opladen deelnemers van de VWB" menupunt. Er wordt een bevestiging gevraagd van de actie omdat je na het afsluiten GEEN deelnemers meer kan toevoegen.  
 Het afsluiten van de organisatie moet maar aan 1 tafel gebeuren en dus niet bij elke individuele inschrijftafel. De gegevens van de verschillende tafels moeten ook niet worden samengevoegd.
 
-Je zal na het afsluiten een mail krijgen met alle details van je organisatie. Je kan de organisatie details nadien nog altijd oproepen via (https://www.grasoft.be/vwbrit/inschrijving/overzichtperjaar.php).
+Je zal na het afsluiten een mail krijgen met alle details van je organisatie. Je kan de organisatie details nadien nog altijd oproepen via [https://www.grasoft.be/vwbrit/inschrijving/overzichtperjaar.php](https://www.grasoft.be/vwbrit/inschrijving/overzichtperjaar.php).
