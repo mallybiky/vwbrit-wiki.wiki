@@ -3,7 +3,7 @@ Dit is het belangrijkste scherm van de software waar de eigenlijke inschrijving 
 
 # scherm #
 ## titel ##
-![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/4103667587-Capture.PNG)
+![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/583577895-2021-10-02_12h04_08.png)
 
 * Op het titel onderdeel kunnen de verschillende menu punten uitgevoerd worden. 
 * Een klik op het GraSoft logo herstart de inschrijving zodat alle organisatie parameters opnieuw moeten ingebracht worden.
@@ -11,15 +11,20 @@ Dit is het belangrijkste scherm van de software waar de eigenlijke inschrijving 
 
 ## club - event - datum ##
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/632808986-Capture.PNG)
-
 Onder de titel komt en naam van de club, de organisatie omschrijving en de datum van de organisatie.
 
 ## deelnemers details ##
-![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/2010540005-Capture.PNG)
+![2021-10-02_12h06_08.png](https://bitbucket.org/repo/kMRrzao/images/1252290420-2021-10-02_12h06_08.png)
 Dit deel wordt opgevuld nadat een fietser is ingeschreven. Bevat:
 
-* naam van de fietser  
-* barcode van de fietser  
+* naam van de fietser (de kleur van de naam is afhankelijk van een aantal situaties)
+    * groen = junior
+    * blauw = volwassene
+    * grijs = senior
+* geslacht
+* barcode van de fietser (de kleur van de barcode is afhankelijk van een aantal situaties)
+    * blauw = normale inschrijving
+    * groen = voor-inschrijving
 * federatie  
 * clubnaam: je kan klikken op de clubnaam om de fietsers van de club te tonen (zodat ze langs die weg ook ingeschreven kunnen worden)
 
@@ -68,6 +73,11 @@ Deze grafiek kan misschien in eerst instantie niet nodig zijn maar je kan er all
 ![Capture.PNG](https://bitbucket.org/repo/kMRrzao/images/3985353291-Capture.PNG)
 
 Hier worden de deelnemers getoond nadat ze ingeschreven zijn. De deelnemers van andere tafels worden NIET getoond tenzij de "internet of things" optie aan staat.
+
+### voor-inschrijvingen ###
+![2021-10-02_12h31_30.png](https://bitbucket.org/repo/kMRrzao/images/1501228746-2021-10-02_12h31_30.png)
+Hier worden alle voor-ingeschreven fietsers getoond gesorteerd volgens periode en naam. Je kan ook zien wanneer ze aan de inschrijftafel (en aan welke tafel) ze gepasseerd zijn.  
+In de titel van het tab blad staan 2 getallen (38/56). Het eerst getal is hoeveel voor-inschrijvers er reeds langs de inschrijftafel gepasseerd zijn en het 2de getal zijn het totaal aantal voor-inschrijvingen.
 
 # nadat alle deelnemers vertrokken zijn #
 Vergeet, nadat alle deelnemers vertrokken zijn, de organisatie niet af te sluiten en de gegevens door te sturen naar de VWB. Het afsluiten doe je vanuit het rapport menu met het "opladen deelnemers van de VWB" menupunt. Er wordt een bevestiging gevraagd van de actie omdat je na het afsluiten GEEN deelnemers meer kan toevoegen.  
