@@ -1,5 +1,5 @@
 # inschrijver informatie #
-Elke inschrijftafel heeft zijn eigen verantwoordelijke die gekenmerkt wordt door zijn (8-cijferig) VWB lidnr (dat terug te vinden is op je VWB licentie). Sinds begin 2020 kan je hier ook je vwb barcode alsook je eID barcode gebruiken. 
+Elke inschrijftafel heeft zijn eigen verantwoordelijke die gekenmerkt wordt door zijn (8-cijferig) VWB lidnr (dat terug te vinden is op je VWB licentie). Sinds begin 2020 kan je hier ook je vwb barcode alsook je eID barcode gebruiken.  
 Het is de bedoeling dat iedere tafel zijn eigen unieke volgnummer gebruikt. 
 
 # scherm #
