@@ -28,5 +28,5 @@ Deze optie zal wel voor een hoger (mobiel) data verbruik zorgen.
 # volgend scherm #
 Het volgende scherm hangt af van de gekozen opties op dit scherm.
 
-* Zonder voor inschrijvingen en zonder elektronische betalingen: [inschrijving](inschrijving). 
+* Zonder voor-inschrijvingen en zonder elektronische betalingen: [inschrijving](inschrijving). 
 * Met elektronische betalingen: [payconiq-info](payconiq-info).
