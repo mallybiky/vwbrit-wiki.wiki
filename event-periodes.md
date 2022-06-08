@@ -1,5 +1,5 @@
 # Deelnemer vertrek periodes #
-Per organisatie kunnen 1 of meerdere vertrekperiodes ingesteld worden en per periode kan er aangegeven worden hoeveel deelnemers er mogen vertrekken.
+Per organisatie kunnen 1 of meerdere vertrekperiodes ingesteld worden en per periode kan er aangegeven worden hoeveel deelnemers er mogen vertrekken. Er moet minstens één periode worden ingesteld om met voor-inschrijvingen te kunnen werken. 
 
 # scherm #
 ![2021-07-01_10h09_16.png](https://bitbucket.org/repo/kMRrzao/images/4274310316-2021-07-01_10h09_16.png)
