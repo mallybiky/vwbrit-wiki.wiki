@@ -14,4 +14,5 @@ Je kan ook de windows toets indrukken gevolgd door r waar je dan "javaw -jar C:\
 ![2022-10-01_19h34_11.png](https://bitbucket.org/repo/kMRrzao/images/2776499222-2022-10-01_19h34_11.png)
 
 Zodat de software dan wordt opgestart:
+
 ![2022-10-01_19h35_46.png](https://bitbucket.org/repo/kMRrzao/images/187639612-2022-10-01_19h35_46.png)
