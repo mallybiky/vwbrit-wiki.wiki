@@ -7,4 +7,8 @@ Dit probleem kan omzeild worden via de volgende stappen:
 * Nadat de java geïnstalleerd is op je computer, kan je de alternatieve versie van de software downloaden via de [grasoft.be website](https://www.grasoft.be/mtb/VwbRitOfflineScanner-jar-with-dependencies.jar) en die je eender waar op je computer mag bewaren (bv C:\Users\ronny.aerts\Downloads).
 
 * De VwbRit offline scanner software kan nu gestart worden door het uitvoeren van "javaw -jar VwbRitOfflineScanner-jar-with-dependencies.jar" met de voorwaarde dat je in de folder staat waar je de download bewaard hebt.
+
 ![2022-10-01_19h31_43.png](https://bitbucket.org/repo/kMRrzao/images/966602699-2022-10-01_19h31_43.png)
+
+Je kan ook de windows toets indrukken gevolgd door r waar je dan "javaw -jar C:\Users\ronny.aerts\Downloads\VwbRitOfflineScanner-jar-with-dependencies.jar" in kan plakken.
+![2022-10-01_19h34_11.png](https://bitbucket.org/repo/kMRrzao/images/2776499222-2022-10-01_19h34_11.png)
