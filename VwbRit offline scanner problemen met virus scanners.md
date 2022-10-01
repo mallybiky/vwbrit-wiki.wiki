@@ -4,6 +4,7 @@ Dit probleem kan omzeild worden via de volgende stappen:
 
 * De toepassing zelf maakt gebruik van [java](https://nl.wikipedia.org/wiki/Java_(programmeertaal)) die op je computer dient aanwezig te zijn. De te downloaden .exe bevat een manier om de java te downloaden en installeren maar dat moet nu op een andere manier. Navigeer naar https://www.java.com/nl/download/ waar je minstens de java 8 64-bit versie (nieuwer mag ook) download en uitvoert. 
 
-* Nadat de java geïnstalleerd is op je computer, kan je de alternatieve versie van de software downloaden via de [grasoft.be website](https://www.grasoft.be/mtb/VwbRitOfflineScanner-jar-with-dependencies.jar) en die je eender waar op je computer mag bewaren (bv c:\Users\ronny.aerts).
+* Nadat de java geïnstalleerd is op je computer, kan je de alternatieve versie van de software downloaden via de [grasoft.be website](https://www.grasoft.be/mtb/VwbRitOfflineScanner-jar-with-dependencies.jar) en die je eender waar op je computer mag bewaren (bv C:\Users\ronny.aerts\Downloads).
 
-* De VwbRit offline scanner software kan nu gestart worden door het uitvoeren van "javaw -jar VwbRitOfflineScanner-jar-with-dependencies.jar" met de voorwaarde dat je in de folder staat waar je de download bewaard heb.
+* De VwbRit offline scanner software kan nu gestart worden door het uitvoeren van "javaw -jar VwbRitOfflineScanner-jar-with-dependencies.jar" met de voorwaarde dat je in de folder staat waar je de download bewaard hebt.
+![2022-10-01_19h31_43.png](https://bitbucket.org/repo/kMRrzao/images/966602699-2022-10-01_19h31_43.png)
