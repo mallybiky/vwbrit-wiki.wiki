@@ -1,0 +1,3 @@
+De VwbRit offline scanner toepassing kan gedownload via de [grasoft.be website](https://www.grasoft.be/mtb/VwbRitOfflineScanner.exe). Een aantal internet browsers enerzijds maar ook een aantal virus scanners hebben een probleem met de toepassing en verdenken ze ervan een virus te bevatten. De redenering is echter gebaseerd op het weinig download en gebruiken van deze toepassing. De virus scanners zijn maw achterdochtig met toepassingen die ze niet direct kennen. 
+
+Om dit probleem te omzeilen
