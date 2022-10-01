@@ -11,6 +11,7 @@ Dit probleem kan omzeild worden via de volgende stappen:
 ![2022-10-01_19h31_43.png](https://bitbucket.org/repo/kMRrzao/images/966602699-2022-10-01_19h31_43.png)
 
 Je kan, als alternatieve opstart methode, ook de windows toets indrukken gevolgd door r waar je dan "javaw -jar C:\Users\ronny.aerts\Downloads\VwbRitOfflineScanner-jar-with-dependencies.jar" in kan plakken (als je de software bewaard hebt in de C:\Users\ronny.aerts\Downloads folder).
+
 ![2022-10-01_19h34_11.png](https://bitbucket.org/repo/kMRrzao/images/2776499222-2022-10-01_19h34_11.png)
 
 Zodat de software dan wordt opgestart:
