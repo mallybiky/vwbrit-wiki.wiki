@@ -15,7 +15,8 @@ Je kan dit scherm verlaten met de "stop scanning" knop of met de ESC toets.
 Dit scherm kan gevolgd worden door het [rugnr scan scherm](scanrugnr) indien er met rugnummers gewerkt wordt. 
 
 # dag-licenties #
-Een dag licentie barcode kan worden ingescant maar als er gewerkt wordt zonder dag licentie barcodes, kan de registratie evengoed verlopen via de "dag licentie" knop.
+* Een dag licentie barcode kan worden ingescant maar als er gewerkt wordt zonder dag licentie barcodes, kan de registratie evengoed verlopen via de "dag licentie" knop.
+* Je kan "veel" daglicenties (die dan niet apart gescand zijn) in 1 keer inbrengen door het aantal dag-licenties (bv 125) in het scan veld in te typen gevolgd door het klikken op "dag-licentie". 
 
 # betalen #
 Als de betaling module is geactiveerd bij de [organisatie parameters](event) scherm en er wordt een deelnemers geregistreerd, dan kan een betaling uitgevoerd worden via de "betalen" knop zodat het [betalen](betalen) scherm getoond wordt. Dit scherm zal automatisch getoond worden indien geactiveerd bij de organisatie parameters. 
