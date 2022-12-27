@@ -4,7 +4,7 @@ Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties
 
 # Voor- en nadelen van het online werken
 ## Voordelen
-* Er moet GEEN installatie meer uitgevoerd worden. De software is online te gebruiken via [https://www.grasoft.be/vwbrit/inschrijving].
+* Er moet GEEN installatie meer uitgevoerd worden. De software is online te gebruiken via [https://www.grasoft.be/vwbrit/inschrijving](https://www.grasoft.be/vwbrit/inschrijving).
 * De gegevens worden online in de cloud bewaard en niet lokaal op de computer. Je computer mag maw crashen of vastlopen en dan gaan er nog geen gegevens verloren. 
 * Je kan heel gemakkelijk met meerdere inschrijftafels tegelijk werken. Er moeten hierbij GEEN gegevens tussen de computers onderling uitgewisseld worden (niet voordien, niet tijdens en niet nadien). Het opladen van de gegevens naar de VWB moet maar op 1 pc uitgevoerd worden.
 * Je moet er zelf niet meer voor zorgen dat je de actuele versie van de software hebt.
