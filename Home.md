@@ -17,6 +17,6 @@ Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties
 * Ook de "cloud" kan onbeschikbaar zijn en zolang dat duurt is de software door niemand te gebruiken. 
 
 # Flow
-De flow van een organisatie begint met het [ingeven van de tafel verantwoordelijke](inschrijver). Vergeet niet helemaal op het einde de organisatie af te sluiten om zo de deelnemers door te sturen naar de VWB. Dit gebeurd via het rapport menu.
+De flow van een organisatie begint met het [ingeven van de tafel verantwoordelijke](inschrijver). Vergeet niet helemaal op het einde de organisatie af te sluiten om zo de deelnemers door te sturen naar de VWB. Dit gebeurt via het rapport menu.
 
 Veel plezier met de software.
