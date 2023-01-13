@@ -56,7 +56,7 @@ Voegt een (volwassenen) daglicentie toe. Dit werkt ook via alt+l toetsen combina
 ### zoek ###
 [Zoek fietsers](zoekfietsers). Dit werkt ook via alt+z toetsen combinatie.
 
-### totaal ###
+### totaal aantal deelnemers ###
 Aan de rechterkant van het scherm staat in het donkerblauw het totaal aantal deelnemers. Dit aantal wordt niet automatisch verhoogd bij inschrijvingen aan andere tafels tenzij de "internet of things" optie aan staat. 
 Je kan op het aantal klikken om een nieuwe pagina te krijgen met alle deelnemers. Dit scherm is puur ter informatie waar geen extra functionaliteit achter zit. 
 
