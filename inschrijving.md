@@ -15,6 +15,7 @@ Onder de titel komt en naam van de club, de organisatie omschrijving en de datum
 
 ## deelnemers details ##
 ![2021-10-02_12h06_08.png](https://bitbucket.org/repo/kMRrzao/images/1252290420-2021-10-02_12h06_08.png)
+
 Dit deel wordt opgevuld nadat een fietser is ingeschreven. Bevat:
 
 * naam van de fietser (de kleur van de naam is afhankelijk van een aantal situaties)
