@@ -19,7 +19,8 @@ Dit scherm kan gevolgd worden door het [rugnr scan scherm](scanrugnr) indien er 
 * Je kan "veel" daglicenties (die dan niet apart gescand zijn) in 1 keer inbrengen door het aantal daglicenties (bv 125) in het scan veld in te typen gevolgd door het klikken op "dag licentie". Deze functionaliteit is enkel voorhanden voor volwassenen en niet voor jongeren. 
 
 # betalen #
-Als de betaling module is geactiveerd bij de [organisatie parameters](event) scherm en er wordt een deelnemers geregistreerd, dan kan een betaling uitgevoerd worden via de "betalen" knop zodat het [betalen](betalen) scherm getoond wordt. Dit scherm zal automatisch getoond worden indien geactiveerd bij de organisatie parameters. 
+Als de betaling module is geactiveerd bij de [organisatie parameters](event) scherm en er wordt een deelnemers geregistreerd, dan kan een betaling uitgevoerd worden via de "betalen" knop zodat het [betalen](betalen) scherm getoond wordt. Dit scherm zal automatisch getoond worden indien geactiveerd bij de organisatie parameters.  
+Op de [betaling met Payconiq](https://www3.grasoft.be/vwbrit/inschrijving/documents/betaling-met-payconiq.mp4) video kan je een volledige betaling sessie zien waarin dit scherm ook voorkomt. 
 
 # probleem gevallen #
 * Niet gekende fietser  
