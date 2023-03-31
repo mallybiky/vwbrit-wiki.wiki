@@ -4,6 +4,8 @@ Naast de cash betalingen aan de inschrijftafel, kunnen ook elektronische betalin
 # scherm #
 ![2021-10-02_14h43_29.png](https://bitbucket.org/repo/kMRrzao/images/936638755-2021-10-02_14h43_29.png)
 
+Op de [betaling met Payconiq](https://www3.grasoft.be/vwbrit/inschrijving/documents/betaling-met-payconiq.mp4) video kan je een volledige betaling sessie zien waarin dit scherm ook voorkomt.
+
 # Stappen #
 1. De inschrijver klikt op de "betalen met payconiq QR code" knop op het [betalen](betalen) scherm.
 2. Dit scherm opent en een unieke payconiq [QR code](https://www.payconiq.be/nl/faq/wat-is-een-qr-code) wordt aangemaakt. 
