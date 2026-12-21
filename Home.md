@@ -1,6 +1,6 @@
 # online VWB deelnemers registratie (in de "cloud")
 
-Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties geregistreerd worden via de [VwbRit windows software](https://www.grasoft.be/mtb/index.htm?vwbrit.htm). Deze software werd lokaal op een windows computer geÃ¯nstalleerd. Sinds 1-mei-2018 is het ook mogelijk om de software volledig online (in de "cloud") te gebruiken zodat geen lokale installatie moet uitgevoerd worden. Sinds juni 2021 is de offline versie van de software niet meer beschikbaar en blijft enkel de online versie over.  
+Sinds het jaar 2000 kunnen deelnemers bij [VWB](https://www.vwb.be) organisaties geregistreerd worden via de [VwbRit windows software](https://www.grasoft.be/mtb/index.htm?vwbrit.htm). Deze software werd lokaal op een windows computer geïnstalleerd. Sinds 1-mei-2018 is het ook mogelijk om de software volledig online (in de "cloud") te gebruiken zodat geen lokale installatie moet uitgevoerd worden. Sinds juni 2021 is de offline versie van de software niet meer beschikbaar en blijft enkel de online versie over.  
 
 # Voor- en nadelen van het online werken
 ## Voordelen
